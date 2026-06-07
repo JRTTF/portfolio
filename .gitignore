@@ -1,0 +1,6 @@
+# 原始抽圖暫存（網站只需要 assets/img/work）
+assets/img/pages/
+assets/img/embedded/
+# 建置與抽圖腳本
+*.py
+__pycache__/
